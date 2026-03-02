@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Triệt tiêu mọi khoảng hở của trình duyệt */
+:root, body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #09090b; /* Màu nền tối cho đồng bộ */
+}
